@@ -1,0 +1,29 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+@import "tailwindcss";
+
+@layer components{
+    .container{
+        @apply w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 xl:px-20 2xl:px-24;
+    }
+    .primary-btn{
+      @apply bg-primary text-white
+      font-semibold py-3 px-4 rounded-xl
+      shadow-[0px_10px_14px_-7px_#de0029]
+      hover:!scale-110 duration-300;
+    }
+}
+
+@theme {
+  --color-primary: #de2c4d;
+  --color-secondary: #fb923c;
+  --font-poppins: "Poppins", sans-serif;
+  --font-averia: "Averia Serif Libre", serif;
+}
+
+@layer utilities{
+  .drop-shadow{
+    filter:drop-shadow(-6px 8px 15px rgba(0,0,0,0.2));
+  }
+}
